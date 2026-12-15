@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kitaplık Evim</string>
+    <string name="title_activity_main">Kitaplık Evim</string>
+    <string name="package_name">app.kitaplik.evim</string>
+    <string name="custom_url_scheme">app.kitaplik.evim</string>
+</resources>

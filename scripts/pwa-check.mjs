@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-sandbox', '--enable-webgl', '--autoplay-policy=no-user-gesture-required'] });
+const ctx = await b.newContext({ viewport: { width: 480, height: 270 } }); const page = await ctx.newPage();
+await page.goto('http://127.0.0.1:4173/'); await page.waitForSelector('.splash .btn:not([disabled])', { timeout: 120000 }); await page.click('.splash .btn');
+await page.waitForTimeout(15000);
+console.log('audio', await page.evaluate(() => ({ real: window.__kt.audio.real, st: window.__kt.audio.ctx && window.__kt.audio.ctx.state })));
+const sw = await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return r ? (r.active ? 'active' : 'installing') : 'yok'; }); console.log('sw', sw);
+const cdp = await ctx.newCDPSession(page); const e = await cdp.send('Page.getInstallabilityErrors'); console.log('installabilityErrors', JSON.stringify(e.installabilityErrors));
+const m = await cdp.send('Page.getAppManifest'); console.log('manifest', m.url, (m.errors||[]).length, m.data ? JSON.parse(m.data).name : '');
+await b.close();

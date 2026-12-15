@@ -1,0 +1,1232 @@
+{
+  "generated": "2026-12-15T14:21:34.439Z",
+  "source": "Poly Haven (polyhaven.com)",
+  "license": "CC0 1.0 (Public Domain) \u2014 https://polyhaven.com/license",
+  "models": [
+    {
+      "id": "antique_ceramic_vase_01",
+      "name": "Antique Ceramic Vase 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/antique_ceramic_vase_01",
+      "polycount": 9408,
+      "path": "assets/models/antique_ceramic_vase_01/antique_ceramic_vase_01.gltf"
+    },
+    {
+      "id": "ArmChair_01",
+      "name": "Arm Chair 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/ArmChair_01",
+      "polycount": 5626,
+      "path": "assets/models/ArmChair_01/ArmChair_01.gltf"
+    },
+    {
+      "id": "Barrel_01",
+      "name": "Barrel_01",
+      "authors": [
+        "Jorge Camacho"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/Barrel_01",
+      "polycount": 2682,
+      "path": "assets/models/Barrel_01.glb"
+    },
+    {
+      "id": "book_encyclopedia_set_01",
+      "name": "Book Encyclopedia Set 01",
+      "authors": [
+        "John Malcolm"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+      "polycount": 67306,
+      "path": "assets/models/book_encyclopedia_set_01/book_encyclopedia_set_01.gltf"
+    },
+    {
+      "id": "boulder_01",
+      "name": "Boulder 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/boulder_01",
+      "polycount": 123976,
+      "path": "assets/models/boulder_01.glb"
+    },
+    {
+      "id": "brass_candleholders",
+      "name": "Brass Candleholders",
+      "authors": [
+        "Tina"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/brass_candleholders",
+      "polycount": 41936,
+      "path": "assets/models/brass_candleholders/brass_candleholders.gltf"
+    },
+    {
+      "id": "brass_vase_01",
+      "name": "Brass Vase 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/brass_vase_01",
+      "polycount": 21440,
+      "path": "assets/models/brass_vase_01/brass_vase_01.gltf"
+    },
+    {
+      "id": "ceramic_vase_02",
+      "name": "Ceramic Vase 02",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/ceramic_vase_02",
+      "polycount": 2756,
+      "path": "assets/models/ceramic_vase_02/ceramic_vase_02.gltf"
+    },
+    {
+      "id": "chess_set",
+      "name": "Chess Set",
+      "authors": [
+        "Riley Queen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/chess_set",
+      "polycount": 76920,
+      "path": "assets/models/chess_set/chess_set.gltf"
+    },
+    {
+      "id": "chinese_cabinet",
+      "name": "Chinese Cabinet",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/chinese_cabinet",
+      "polycount": 15668,
+      "path": "assets/models/chinese_cabinet/chinese_cabinet.gltf"
+    },
+    {
+      "id": "ClassicConsole_01",
+      "name": "Classic Console 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/ClassicConsole_01",
+      "polycount": 7566,
+      "path": "assets/models/ClassicConsole_01/ClassicConsole_01.gltf"
+    },
+    {
+      "id": "CoffeeTable_01",
+      "name": "Coffee Table 01",
+      "authors": [
+        "Fernando Quinn"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/CoffeeTable_01",
+      "polycount": 10404,
+      "path": "assets/models/CoffeeTable_01.glb"
+    },
+    {
+      "id": "desk_lamp_arm_01",
+      "name": "Desk Lamp Arm 01",
+      "authors": [
+        "Yann Kervran",
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "polycount": 25710,
+      "path": "assets/models/desk_lamp_arm_01/desk_lamp_arm_01.gltf"
+    },
+    {
+      "id": "fancy_picture_frame_02",
+      "name": "Fancy Picture Frame 02",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fancy_picture_frame_02",
+      "polycount": 35102,
+      "path": "assets/models/fancy_picture_frame_02/fancy_picture_frame_02.gltf"
+    },
+    {
+      "id": "GothicCabinet_01",
+      "name": "Gothic Cabinet 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/GothicCabinet_01",
+      "polycount": 12170,
+      "path": "assets/models/GothicCabinet_01/GothicCabinet_01.gltf"
+    },
+    {
+      "id": "hanging_picture_frame_03",
+      "name": "Hanging Picture Frame 03",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/hanging_picture_frame_03",
+      "polycount": 24348,
+      "path": "assets/models/hanging_picture_frame_03/hanging_picture_frame_03.gltf"
+    },
+    {
+      "id": "Lantern_01",
+      "name": "Lantern 01",
+      "authors": [
+        "Rajil Jose Macatangay"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/Lantern_01",
+      "polycount": 33902,
+      "path": "assets/models/Lantern_01/Lantern_01.gltf"
+    },
+    {
+      "id": "lantern_chandelier_01",
+      "name": "Lantern Chandelier 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/lantern_chandelier_01",
+      "polycount": 5971,
+      "path": "assets/models/lantern_chandelier_01/lantern_chandelier_01.gltf"
+    },
+    {
+      "id": "mantel_clock_01",
+      "name": "Mantel Clock 01",
+      "authors": [
+        "Yann Kervran",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/mantel_clock_01",
+      "polycount": 29742,
+      "path": "assets/models/mantel_clock_01/mantel_clock_01.gltf"
+    },
+    {
+      "id": "marble_bust_01",
+      "name": "Marble Bust 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/marble_bust_01",
+      "polycount": 17456,
+      "path": "assets/models/marble_bust_01/marble_bust_01.gltf"
+    },
+    {
+      "id": "mid_century_lounge_chair",
+      "name": "Mid Century Lounge Chair",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "polycount": 6148,
+      "path": "assets/models/mid_century_lounge_chair/mid_century_lounge_chair.gltf"
+    },
+    {
+      "id": "modern_arm_chair_01",
+      "name": "Modern Arm Chair 01",
+      "authors": [
+        "Vibrant Nordic"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "polycount": 8916,
+      "path": "assets/models/modern_arm_chair_01/modern_arm_chair_01.gltf"
+    },
+    {
+      "id": "modern_ceiling_lamp_01",
+      "name": "Modern Ceiling Lamp 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "polycount": 5602,
+      "path": "assets/models/modern_ceiling_lamp_01/modern_ceiling_lamp_01.gltf"
+    },
+    {
+      "id": "modern_coffee_table_01",
+      "name": "Modern Coffee Table 01",
+      "authors": [
+        "Amin"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/modern_coffee_table_01",
+      "polycount": 4504,
+      "path": "assets/models/modern_coffee_table_01/modern_coffee_table_01.gltf"
+    },
+    {
+      "id": "ornate_mirror_01",
+      "name": "Ornate Mirror 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/ornate_mirror_01",
+      "polycount": 14246,
+      "path": "assets/models/ornate_mirror_01/ornate_mirror_01.gltf"
+    },
+    {
+      "id": "Ottoman_01",
+      "name": "Ottoman 01",
+      "authors": [
+        "Caspian Fortune"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/Ottoman_01",
+      "polycount": 4240,
+      "path": "assets/models/Ottoman_01/Ottoman_01.gltf"
+    },
+    {
+      "id": "outdoor_table_chair_set_01",
+      "name": "Outdoor Table Chair Set 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+      "polycount": 9828,
+      "path": "assets/models/outdoor_table_chair_set_01.glb"
+    },
+    {
+      "id": "painted_wooden_bench",
+      "name": "Painted Wooden Bench",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/painted_wooden_bench",
+      "polycount": 630,
+      "path": "assets/models/painted_wooden_bench.glb"
+    },
+    {
+      "id": "painted_wooden_chair_01",
+      "name": "Painted Wooden Chair 01",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/painted_wooden_chair_01",
+      "polycount": 724,
+      "path": "assets/models/painted_wooden_chair_01.glb"
+    },
+    {
+      "id": "painted_wooden_shelves",
+      "name": "Painted Wooden Shelves",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/painted_wooden_shelves",
+      "polycount": 524,
+      "path": "assets/models/painted_wooden_shelves/painted_wooden_shelves.gltf"
+    },
+    {
+      "id": "planter_box_01",
+      "name": "Planter Box 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/planter_box_01",
+      "polycount": 8094,
+      "path": "assets/models/planter_box_01.glb"
+    },
+    {
+      "id": "planter_box_02",
+      "name": "Planter Box 02",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/planter_box_02",
+      "polycount": 10944,
+      "path": "assets/models/planter_box_02.glb"
+    },
+    {
+      "id": "planter_pot_clay",
+      "name": "Planter Pot Clay",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/planter_pot_clay",
+      "polycount": 3080,
+      "path": "assets/models/planter_pot_clay.glb"
+    },
+    {
+      "id": "potted_plant_01",
+      "name": "Potted Plant 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/potted_plant_01",
+      "polycount": 96030,
+      "path": "assets/models/potted_plant_01/potted_plant_01.gltf"
+    },
+    {
+      "id": "potted_plant_02",
+      "name": "Potted Plant 02",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/potted_plant_02",
+      "polycount": 69806,
+      "path": "assets/models/potted_plant_02/potted_plant_02.gltf"
+    },
+    {
+      "id": "potted_plant_04",
+      "name": "Potted Plant 04",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/potted_plant_04",
+      "polycount": 6097,
+      "path": "assets/models/potted_plant_04.glb"
+    },
+    {
+      "id": "Rockingchair_01",
+      "name": "Rockingchair 01",
+      "authors": [
+        "Jorge Camacho"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/Rockingchair_01",
+      "polycount": 11866,
+      "path": "assets/models/Rockingchair_01/Rockingchair_01.gltf"
+    },
+    {
+      "id": "round_wooden_table_01",
+      "name": "Round Wooden Table 01",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/round_wooden_table_01",
+      "polycount": 8640,
+      "path": "assets/models/round_wooden_table_01/round_wooden_table_01.gltf"
+    },
+    {
+      "id": "shrub_01",
+      "name": "Shrub 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/shrub_01",
+      "polycount": 282224,
+      "path": "assets/models/shrub_01.glb"
+    },
+    {
+      "id": "side_table_01",
+      "name": "Side Table 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/side_table_01",
+      "polycount": 2756,
+      "path": "assets/models/side_table_01/side_table_01.gltf"
+    },
+    {
+      "id": "Sofa_01",
+      "name": "Sofa 01",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/Sofa_01",
+      "polycount": 4101,
+      "path": "assets/models/Sofa_01/Sofa_01.gltf"
+    },
+    {
+      "id": "sofa_03",
+      "name": "Sofa 03",
+      "authors": [
+        "Fran Calvente"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/sofa_03",
+      "polycount": 8004,
+      "path": "assets/models/sofa_03/sofa_03.gltf"
+    },
+    {
+      "id": "tea_set_01",
+      "name": "Tea Set 01",
+      "authors": [
+        "James Ray Cock",
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/tea_set_01",
+      "polycount": 40296,
+      "path": "assets/models/tea_set_01/tea_set_01.gltf"
+    },
+    {
+      "id": "throw_pillows_01",
+      "name": "Throw Pillows 01",
+      "authors": [
+        "Serhii Khromov"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/throw_pillows_01",
+      "polycount": 6362,
+      "path": "assets/models/throw_pillows_01/throw_pillows_01.gltf"
+    },
+    {
+      "id": "tree_stump_01",
+      "name": "Tree Stump 01",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/tree_stump_01",
+      "polycount": 41046,
+      "path": "assets/models/tree_stump_01.glb"
+    },
+    {
+      "id": "vintage_cabinet_01",
+      "name": "Vintage Cabinet 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/vintage_cabinet_01",
+      "polycount": 61096,
+      "path": "assets/models/vintage_cabinet_01/vintage_cabinet_01.gltf"
+    },
+    {
+      "id": "vintage_day_bed",
+      "name": "Vintage Day Bed",
+      "authors": [
+        "Aron \u0141yczek"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/vintage_day_bed",
+      "polycount": 2715,
+      "path": "assets/models/vintage_day_bed/vintage_day_bed.gltf"
+    },
+    {
+      "id": "vintage_grandfather_clock_01",
+      "name": "Vintage Grandfather Clock 01",
+      "authors": [
+        "Yann Kervran",
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+      "polycount": 12604,
+      "path": "assets/models/vintage_grandfather_clock_01/vintage_grandfather_clock_01.gltf"
+    },
+    {
+      "id": "vintage_oil_lamp",
+      "name": "Vintage Oil Lamp",
+      "authors": [
+        "Monsta3D"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/vintage_oil_lamp",
+      "polycount": 7208,
+      "path": "assets/models/vintage_oil_lamp.glb"
+    },
+    {
+      "id": "wicker_basket_01",
+      "name": "Wicker Basket 01",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wicker_basket_01",
+      "polycount": 22276,
+      "path": "assets/models/wicker_basket_01/wicker_basket_01.gltf"
+    },
+    {
+      "id": "wicker_basket_02",
+      "name": "Wicker Basket 02",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wicker_basket_02",
+      "polycount": 17850,
+      "path": "assets/models/wicker_basket_02.glb"
+    },
+    {
+      "id": "wooden_bookshelf_worn",
+      "name": "Wooden Bookshelf Worn",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_bookshelf_worn",
+      "polycount": 10106,
+      "path": "assets/models/wooden_bookshelf_worn/wooden_bookshelf_worn.gltf"
+    },
+    {
+      "id": "wooden_bucket_01",
+      "name": "Wooden Bucket 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_bucket_01",
+      "polycount": 5116,
+      "path": "assets/models/wooden_bucket_01.glb"
+    },
+    {
+      "id": "wooden_candlestick",
+      "name": "Wooden Candlestick",
+      "authors": [
+        "Josh Dean"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_candlestick",
+      "polycount": 3328,
+      "path": "assets/models/wooden_candlestick/wooden_candlestick.gltf"
+    },
+    {
+      "id": "wooden_ladder",
+      "name": "Wooden Ladder",
+      "authors": [
+        "Miroslav Turura"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_ladder",
+      "polycount": 8492,
+      "path": "assets/models/wooden_ladder/wooden_ladder.gltf"
+    },
+    {
+      "id": "wooden_lantern_01",
+      "name": "Wooden Lantern 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_lantern_01",
+      "polycount": 8321,
+      "path": "assets/models/wooden_lantern_01.glb"
+    }
+  ],
+  "textures": [
+    {
+      "id": "bark_brown_02",
+      "name": "Bark Brown 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/bark_brown_02",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/bark_brown_02/"
+    },
+    {
+      "id": "brown_leather",
+      "name": "Brown Leather",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/brown_leather",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/brown_leather/"
+    },
+    {
+      "id": "burned_ground_01",
+      "name": "Burned Ground 01",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/burned_ground_01",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/burned_ground_01/"
+    },
+    {
+      "id": "dark_paneled_wood",
+      "name": "Dark Paneled Wood",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/dark_paneled_wood",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/dark_paneled_wood/"
+    },
+    {
+      "id": "dark_wood",
+      "name": "Dark Wood",
+      "authors": [
+        "Dario Barresi",
+        "Dimitrios Savva",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/dark_wood",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/dark_wood/"
+    },
+    {
+      "id": "dark_wooden_planks",
+      "name": "Dark Wooden Planks",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/dark_wooden_planks",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/dark_wooden_planks/"
+    },
+    {
+      "id": "denim_fabric",
+      "name": "Denim Fabric",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/denim_fabric",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/denim_fabric/"
+    },
+    {
+      "id": "fabric_leather_01",
+      "name": "Fabric Leather 01",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fabric_leather_01",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/fabric_leather_01/"
+    },
+    {
+      "id": "fabric_leather_02",
+      "name": "Fabric Leather 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fabric_leather_02",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/fabric_leather_02/"
+    },
+    {
+      "id": "fabric_pattern_05",
+      "name": "Fabric Pattern 05",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fabric_pattern_05",
+      "maps": [
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/fabric_pattern_05/"
+    },
+    {
+      "id": "fabric_pattern_07",
+      "name": "Fabric Pattern 07",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "maps": [
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/fabric_pattern_07/"
+    },
+    {
+      "id": "fine_grained_wood",
+      "name": "Fine Grained Wood",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/fine_grained_wood",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/fine_grained_wood/"
+    },
+    {
+      "id": "herringbone_parquet",
+      "name": "Herringbone Parquet",
+      "authors": [
+        "Jenelle van Heerden",
+        "Sergej Majboroda"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/herringbone_parquet",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/herringbone_parquet/"
+    },
+    {
+      "id": "hinoki_planks",
+      "name": "Hinoki Planks",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/hinoki_planks",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/hinoki_planks/"
+    },
+    {
+      "id": "lacquered_cherry_wood",
+      "name": "Lacquered Cherry Wood",
+      "authors": [
+        "Jenelle van Heerden",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/lacquered_cherry_wood",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/lacquered_cherry_wood/"
+    },
+    {
+      "id": "leather_red_02",
+      "name": "Leather Red 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/leather_red_02",
+      "maps": [
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/leather_red_02/"
+    },
+    {
+      "id": "leather_red_03",
+      "name": "Leather Red 03",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/leather_red_03",
+      "maps": [
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/leather_red_03/"
+    },
+    {
+      "id": "marble_tiles",
+      "name": "Marble Tiles",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/marble_tiles",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/marble_tiles/"
+    },
+    {
+      "id": "oak_wood_planks",
+      "name": "Oak Wood Planks",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/oak_wood_planks",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/oak_wood_planks/"
+    },
+    {
+      "id": "old_wooden_floor_02",
+      "name": "Old Wooden Floor 02",
+      "authors": [
+        "Charlotte Baglioni",
+        "Jenelle van Heerden"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/old_wooden_floor_02",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/old_wooden_floor_02/"
+    },
+    {
+      "id": "painted_plaster_wall",
+      "name": "Painted Plaster Wall",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/painted_plaster_wall",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/painted_plaster_wall/"
+    },
+    {
+      "id": "plastered_wall_03",
+      "name": "Plastered Wall 03",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/plastered_wall_03",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/plastered_wall_03/"
+    },
+    {
+      "id": "poly_wool_herringbone",
+      "name": "Poly Wool Herringbone",
+      "authors": [
+        "colormass",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/poly_wool_herringbone",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/poly_wool_herringbone/"
+    },
+    {
+      "id": "quatrefoil_jacquard_fabric",
+      "name": "Quatrefoil Jacquard Fabric",
+      "authors": [
+        "colormass",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/quatrefoil_jacquard_fabric/"
+    },
+    {
+      "id": "rock_wall_08",
+      "name": "Rock Wall 08",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/rock_wall_08",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/rock_wall_08/"
+    },
+    {
+      "id": "rough_linen",
+      "name": "Rough Linen",
+      "authors": [
+        "colormass",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/rough_linen",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/rough_linen/"
+    },
+    {
+      "id": "rustic_stone_wall",
+      "name": "Rustic Stone Wall",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/rustic_stone_wall",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/rustic_stone_wall/"
+    },
+    {
+      "id": "slate_floor",
+      "name": "Slate Floor",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/slate_floor",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/slate_floor/"
+    },
+    {
+      "id": "snow_02",
+      "name": "Snow 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/snow_02",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/snow_02/"
+    },
+    {
+      "id": "velour_velvet",
+      "name": "Velour Velvet",
+      "authors": [
+        "colormass",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/velour_velvet",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/velour_velvet/"
+    },
+    {
+      "id": "white_plaster_02",
+      "name": "White Plaster 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/white_plaster_02/"
+    },
+    {
+      "id": "wood_plank_wall",
+      "name": "Wood Plank Wall",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wood_plank_wall",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/wood_plank_wall/"
+    },
+    {
+      "id": "wooden_floor_01",
+      "name": "Wooden Floor 01",
+      "authors": [
+        "Charlotte Baglioni",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_floor_01",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/wooden_floor_01/"
+    },
+    {
+      "id": "wool_boucle",
+      "name": "Wool Boucle",
+      "authors": [
+        "colormass",
+        "Rico Cilliers"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wool_boucle",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/wool_boucle/"
+    },
+    {
+      "id": "worn_plaster_wall",
+      "name": "Worn Plaster Wall",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/worn_plaster_wall",
+      "maps": [
+        "diff",
+        "nor",
+        "arm"
+      ],
+      "path": "assets/textures/worn_plaster_wall/"
+    }
+  ],
+  "hdris": [
+    {
+      "id": "frozen_lake",
+      "name": "Frozen Lake",
+      "authors": [
+        "Alexander Scholten"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/frozen_lake",
+      "resolution": "2k",
+      "path": "assets/hdri/frozen_lake_2k.hdr"
+    },
+    {
+      "id": "snowy_forest_path_01",
+      "name": "Snowy Forest Path 01",
+      "authors": [
+        "Oliksiy Yakovlyev"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/snowy_forest_path_01",
+      "resolution": "2k",
+      "path": "assets/hdri/snowy_forest_path_01_2k.hdr"
+    },
+    {
+      "id": "snowy_hillside",
+      "name": "Snowy Hillside",
+      "authors": [
+        "Andreas Mischok"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/snowy_hillside",
+      "resolution": "2k",
+      "path": "assets/hdri/snowy_hillside_2k.hdr"
+    },
+    {
+      "id": "snowy_park_01",
+      "name": "Snowy Park 01",
+      "authors": [
+        "Oliksiy Yakovlyev"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/snowy_park_01",
+      "resolution": "2k",
+      "path": "assets/hdri/snowy_park_01_2k.hdr"
+    },
+    {
+      "id": "warm_reception_dinner",
+      "name": "Warm Reception Dinner",
+      "authors": [
+        "Dimitrios Savva",
+        "Jarod Guest"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/warm_reception_dinner",
+      "resolution": "1k",
+      "path": "assets/hdri/warm_reception_dinner_1k.hdr"
+    },
+    {
+      "id": "wooden_lounge",
+      "name": "Wooden Lounge",
+      "authors": [
+        "Greg Zaal"
+      ],
+      "license": "CC0",
+      "url": "https://polyhaven.com/a/wooden_lounge",
+      "resolution": "1k",
+      "path": "assets/hdri/wooden_lounge_1k.hdr"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+Kitaplık Evim'e Hoş Geldin
+
+Bu uygulama, kitaplarını gerçek bir evde gezer gibi raflara dizdiğin, sayfa çevirerek okuduğun ve sayfalara not aldığın kişisel bir 3D kütüphanedir.
+
+Gezinme
+
+W A S D veya ok tuşlarıyla yürü. Fareyi basılı tutup sürükleyerek etrafına bak. Telefonda sol alttaki çubukla yürü, ekranı sürükleyerek bak. Shift tuşu hızlandırır.
+
+Koltuğa yaklaştığında ekranda "Otur" düğmesi belirir (veya E tuşu). Oturduğunda kamera alçalır; ayağa kalkmak için aynı düğmeyi ya da Esc tuşunu kullan.
+
+Kapıya yaklaşıp E tuşuna bastığında bir sonraki odaya geçersin. Sol üstteki "Odalar" menüsünden de istediğin odaya hızlıca gidebilirsin.
+
+Kitaplar
+
+Bir kitabın üzerine geldiğinde kitap hafifçe öne çıkar ve adı görünür. Tıkladığında kitap raftan çıkar, sana doğru gelir ve açılır. Sayfaları klavyenin sol ve sağ ok tuşlarıyla, sayfa köşesinden tutup sürükleyerek ya da kenar düğmeleriyle çevirebilirsin.
+
+Üzerine geldiğin kitabı G tuşuyla eline alabilirsin. Elindeki kitabı bir rafa tıklayarak bırakırsın. Başka odaya götürüp orada da bırakabilirsin.
+
+Notlar
+
+Okurken sağ üstteki "Notlar" düğmesiyle not panelini aç. Bir sayfaya bağlı not, o sayfa açıldığında yeniden görünür. Alıntı, önemli pasaj ve okuma yorumu da ekleyebilirsin. Kitap taşındığında notlar kitapla birlikte gider.
+
+Kitaplarını kapattığında kaldığın sayfa saklanır ve bir sonraki açılışta oradan devam edersin.
+
+Kitap ekleme ve yerleştirme
+
+Üstteki "＋ Kitap ekle" ile ad, yazar, ISBN, açıklama ve kapak görseli girebilirsin. İstersen bir TXT, MD, EPUB veya PDF dosyası yükleyerek kitabın içeriğini de eklersin; metin otomatik olarak sayfalara bölünür. Kitabı "Otomatik" (ilk uygun boş raf), "Rafı seç" (oda, kitaplık ve raf belirleyerek) ya da "Sonra" (rafsız) seçeneğiyle yerleştirebilirsin.
+
+Her rafın kapasitesi kitapların kalınlığına göre hesaplanır. Raf doluysa uygulama seni uyarır ve başka bir raf önerir.
+
+Envanter, arama ve taşıma
+
+"Envanter" bütün kitaplarını konumlarıyla listeler: oda, kitaplık, raf. Ad, yazar veya ISBN ile arayabilir, okuma durumuna ve odaya göre süzebilirsin. "Göster" dediğinde kamera seni kitabın bulunduğu rafın önüne götürür ve kitabı vurgular. Taşımak için kitabı G ile elinize alıp başka bir rafa tıklayabilir ya da envanterdeki "Taşı" düğmesini kullanabilirsin.
+
+Odalar, kitaplıklar ve ambiyans
+
+"Odalar" menüsünden yeni bir oda oluşturabilir, temasını seçebilirsin: kış, klasik, modern, manzaralı, akademi veya tavan arası. "Kitaplıklar" ile duvarlara yeni kitaplık ekler, raf sayısını ve genişliğini değiştirirsin.
+
+"Ambiyans" ile şömine, kar veya yağmur, ışık parlaklığı, günün saati ve ses seviyelerini her oda için ayrı ayarlarsın. Şömine çıtırtısı, rüzgar ve yağmur sesi cihazında üretilir; internet gerekmez.
+
+Çevrimdışı kullanım
+
+Tarayıcıda "Ana ekrana ekle" ile uygulamayı yükleyebilirsin. Ayarlar bölümündeki "Çevrimdışı kullanım için tüm 3B varlıkları indir" düğmesi sahnedeki bütün modelleri bir kez indirir; sonra internetsiz de çalışır. Verilerin bu cihazda saklanır; Ayarlar'dan yedek alabilirsin.
+
+İyi okumalar!
+

@@ -1,0 +1,11 @@
+{
+  "appId": "app.kitaplik.evim",
+  "appName": "Kitaplık Evim",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

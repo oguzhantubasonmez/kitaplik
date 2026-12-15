@@ -1,0 +1,20 @@
+// Hızlı görsel kontrol: node scripts/shot.mjs <out.png> '{"x":0,"z":2,"yaw":0,"pitch":0}' [bekleme_ms] [url] [js]
+import { chromium } from 'playwright-core';
+const [out, posJson = '{}', wait = '5000', url = 'http://localhost:5173/', js = ''] = process.argv.slice(2);
+const pos = JSON.parse(posJson);
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-sandbox', '--enable-webgl'] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+const logs = [];
+page.on('console', (m) => { const t = m.text(); if (m.type() === 'error' || m.type() === 'warning') logs.push(m.type() + ': ' + t.slice(0, 300)); });
+page.on('pageerror', (e) => logs.push('PAGEERROR: ' + String(e).slice(0, 400)));
+await page.goto(url, { waitUntil: 'load' });
+await page.waitForFunction(() => window.__kt && window.__kt.lib.getState().ready, null, { timeout: 60000 });
+await page.waitForTimeout(1500);
+await page.evaluate(() => window.__kt.ui.getState().setStarted(true));
+await page.waitForTimeout(+wait > 8000 ? 8000 : 3000);
+if (js) await page.evaluate(js);
+if (Object.keys(pos).length) await page.evaluate((p) => window.__kt.ui.getState().goTo({ instant: true, ...p }), pos);
+await page.waitForTimeout(+wait);
+await page.screenshot({ path: out });
+console.log(logs.slice(0, 15).join('\n'));
+await browser.close();

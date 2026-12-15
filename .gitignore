@@ -1,0 +1,13 @@
+node_modules
+dist
+_raw
+_raw_audio
+_research
+screenshots-out
+tsconfig.tsbuildinfo
+*.log
+*.apk
+.env*
+*.jks
+*.keystore
+local.properties
